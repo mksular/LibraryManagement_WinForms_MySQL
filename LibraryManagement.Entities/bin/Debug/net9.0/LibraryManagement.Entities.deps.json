@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "LibraryManagement.Entities/1.0.0": {
+        "runtime": {
+          "LibraryManagement.Entities.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibraryManagement.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

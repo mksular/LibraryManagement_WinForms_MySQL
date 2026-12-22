@@ -1,0 +1,17 @@
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.DAL.deps.json
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.DAL.runtimeconfig.json
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.DAL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.DAL.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.Entities.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\bin\Debug\net9.0\LibraryManagement.Entities.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.csproj.AssemblyReference.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.AssemblyInfoInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.AssemblyInfo.cs
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.csproj.CoreCompileInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryM.93B5E8B4.Up2Date
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\refint\LibraryManagement.DAL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\LibraryManagement.DAL.genruntimeconfig.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.DAL\obj\Debug\net9.0\ref\LibraryManagement.DAL.dll

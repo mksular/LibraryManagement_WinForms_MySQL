@@ -1,0 +1,11 @@
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\bin\Debug\net9.0\LibraryManagement.Entities.deps.json
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\bin\Debug\net9.0\LibraryManagement.Entities.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\bin\Debug\net9.0\LibraryManagement.Entities.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.AssemblyInfoInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.AssemblyInfo.cs
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.csproj.CoreCompileInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\refint\LibraryManagement.Entities.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\LibraryManagement.Entities.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.Entities\obj\Debug\net9.0\ref\LibraryManagement.Entities.dll
