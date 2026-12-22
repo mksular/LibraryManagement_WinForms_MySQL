@@ -1,0 +1,17 @@
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.BLL.deps.json
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.BLL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.BLL.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.DAL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.Entities.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.Entities.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\bin\Debug\net9.0\LibraryManagement.DAL.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.csproj.AssemblyReference.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.AssemblyInfoInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.AssemblyInfo.cs
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.csproj.CoreCompileInputs.cache
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryM.DBDC1626.Up2Date
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\refint\LibraryManagement.BLL.dll
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\LibraryManagement.BLL.pdb
+D:\mksular\Dev\Dotnet\WinForms\LibraryManagement_WinForms_MySQL\LibraryManagement\LibraryManagement.BLL\obj\Debug\net9.0\ref\LibraryManagement.BLL.dll
