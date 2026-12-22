@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- VS Code C# Dev Kit (v11+) .NET 10 ProjectData tasklarının .NET 9 SDK ile MSB4062 hatası vermesini önler -->
+    <EnableProjectDataOnBuild>false</EnableProjectDataOnBuild>
+  </PropertyGroup>
+</Project>
